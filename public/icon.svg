@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#f4c414"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0c4a6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- Route Tricolor stripe -->
+  <rect x="64" y="424" width="128" height="16" rx="8" fill="#1d4ed8"/>
+  <rect x="192" y="424" width="128" height="16" rx="0" fill="#dc2626"/>
+  <rect x="320" y="424" width="128" height="16" rx="8" fill="#059669"/>
+  <!-- Bus 194 Shadow -->
+  <ellipse cx="256" cy="402" rx="140" ry="18" fill="#020617" opacity="0.65"/>
+  <!-- Side mirrors -->
+  <rect x="92" y="198" width="24" height="56" rx="8" fill="#334155"/>
+  <rect x="396" y="198" width="24" height="56" rx="8" fill="#334155"/>
+  <!-- Roof sign (Girouette 194) -->
+  <rect x="166" y="76" width="180" height="44" rx="12" fill="#0b1120" stroke="#f4c414" stroke-width="5"/>
+  <text x="256" y="108" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="30" text-anchor="middle" fill="#f4c414" letter-spacing="3">194</text>
+  <!-- Upper body (Taxi-be Yellow) -->
+  <rect x="116" y="118" width="280" height="162" rx="34" fill="url(#gold)"/>
+  <!-- Lower body (Line 194 Blue) -->
+  <rect x="116" y="256" width="280" height="122" rx="22" fill="url(#blue)"/>
+  <rect x="116" y="250" width="280" height="14" fill="#f8fafc"/>
+  <!-- Windshield -->
+  <rect x="138" y="142" width="236" height="94" rx="16" fill="url(#glass)" stroke="#0f172a" stroke-width="6"/>
+  <!-- Windshield glare -->
+  <path d="M158 152 L210 152 L172 226 L148 226 Z" fill="#e0f2fe" opacity="0.35"/>
+  <!-- Route placard inside windshield -->
+  <rect x="278" y="200" width="82" height="24" rx="5" fill="#f4c414" stroke="#0f172a" stroke-width="2"/>
+  <text x="319" y="218" font-family="system-ui, sans-serif" font-weight="900" font-size="14" text-anchor="middle" fill="#0f172a">TANA</text>
+  <!-- Grille -->
+  <rect x="200" y="294" width="112" height="34" rx="8" fill="#0f172a"/>
+  <line x1="208" y1="305" x2="304" y2="305" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <line x1="208" y1="317" x2="304" y2="317" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+  <!-- Headlights -->
+  <rect x="134" y="292" width="46" height="28" rx="9" fill="#fef08a" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="332" y="292" width="46" height="28" rx="9" fill="#fef08a" stroke="#f59e0b" stroke-width="3"/>
+  <!-- Bumper -->
+  <rect x="108" y="346" width="296" height="32" rx="12" fill="#1e293b" stroke="#0f172a" stroke-width="4"/>
+  <!-- License plate -->
+  <rect x="214" y="352" width="84" height="20" rx="4" fill="#f8fafc"/>
+  <text x="256" y="367" font-family="monospace" font-weight="800" font-size="13" text-anchor="middle" fill="#0f172a">194 TBT</text>
+  <!-- Wheels -->
+  <rect x="128" y="370" width="46" height="34" rx="10" fill="#020617"/>
+  <rect x="338" y="370" width="46" height="34" rx="10" fill="#020617"/>
+</svg>

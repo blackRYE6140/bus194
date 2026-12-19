@@ -1,0 +1,8 @@
+{
+  "name": "Remix Taxi-be Fury : Antananarivo 3D",
+  "description": "Course combat arcade 3D dans les rues d\u0027Antananarivo avec Taxi-be, noms flottants, menu Pause/Quitter et compte à rebours sonore façon Blur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

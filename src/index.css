@@ -1,0 +1,350 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b1120;
+    color: #f8fafc;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: 'Oxanium', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+/* Effets de compte à rebours façon Blur */
+@keyframes blurCountdownSlam {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.6) skewX(-8deg);
+    filter: brightness(1.35);
+  }
+  22% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.98) skewX(-8deg);
+    filter: brightness(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1) skewX(-8deg);
+    filter: brightness(1);
+  }
+}
+
+@keyframes blurCountdownGo {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.7) skewX(-10deg);
+    filter: brightness(1.4);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.98) skewX(-10deg);
+    filter: brightness(1.15);
+  }
+  75% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.05) skewX(-10deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.35) skewX(-10deg);
+  }
+}
+
+@keyframes blurRingExpand {
+  0% {
+    opacity: 0.9;
+    transform: translate(-50%, -50%) scale(0.45);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(2.4);
+  }
+}
+
+@keyframes missileWarningBlink {
+  0% {
+    transform: scale(0.97);
+  }
+  100% {
+    transform: scale(1.03);
+  }
+}
+
+.countdown-slam {
+  animation: blurCountdownSlam 0.92s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.countdown-go {
+  animation: blurCountdownGo 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.countdown-ring {
+  animation: blurRingExpand 0.82s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.alert-missile-anim {
+  animation: missileWarningBlink 0.55s ease-in-out infinite alternate;
+}
+
+@keyframes wiperSweepLeft {
+  0%, 100% {
+    transform: rotate(-68deg);
+  }
+  50% {
+    transform: rotate(26deg);
+  }
+}
+
+@keyframes wiperSweepRight {
+  0%, 100% {
+    transform: rotate(-68deg);
+  }
+  50% {
+    transform: rotate(26deg);
+  }
+}
+
+.wiper-arm {
+  transform-origin: bottom center;
+  animation: wiperSweepLeft 1.45s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.wiper-arm-delayed {
+  transform-origin: bottom center;
+  animation: wiperSweepRight 1.45s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+/* Lignes de vitesse radiales pendant Nitro / Turbo drift */
+@keyframes speedLinesPulse {
+  0% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
+  100% {
+    opacity: 0.45;
+    transform: scale(1);
+  }
+}
+
+.fx-speed-lines {
+  background: repeating-conic-gradient(
+    from 0deg at 50% 54%,
+    rgba(224, 242, 254, 0) 0deg 8deg,
+    rgba(186, 230, 253, 0.24) 8.4deg 9.1deg,
+    rgba(224, 242, 254, 0) 9.5deg 15deg
+  );
+  -webkit-mask-image: radial-gradient(circle at 50% 54%, transparent 38%, rgba(0, 0, 0, 0.95) 84%);
+  mask-image: radial-gradient(circle at 50% 54%, transparent 38%, rgba(0, 0, 0, 0.95) 84%);
+  animation: speedLinesPulse 0.26s ease-in-out infinite;
+}
+
+@keyframes criticalHpPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 rgba(239, 68, 68, 0);
+  }
+  50% {
+    box-shadow: 0 0 14px rgba(239, 68, 68, 0.9);
+  }
+}
+
+.hp-critical-pulse {
+  animation: criticalHpPulse 0.7s ease-in-out infinite;
+}
+
+@keyframes driftReadyGlow {
+  0%, 100% {
+    box-shadow: 0 0 6px rgba(56, 189, 248, 0.65);
+  }
+  50% {
+    box-shadow: 0 0 14px rgba(250, 204, 21, 0.95);
+  }
+}
+
+.drift-ready-glow {
+  animation: driftReadyGlow 0.5s ease-in-out infinite;
+}
+
+@keyframes slotPickupPop {
+  0% {
+    transform: scale(0.78);
+    filter: brightness(1.7);
+  }
+  55% {
+    transform: scale(1.16);
+    filter: brightness(1.3);
+  }
+  100% {
+    transform: scale(1.05);
+    filter: brightness(1);
+  }
+}
+
+.slot-pickup-pop {
+  animation: slotPickupPop 0.34s cubic-bezier(0.2, 1.35, 0.4, 1);
+}
+
+@keyframes hpShake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-6px);
+  }
+  40% {
+    transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+.hp-hit-shake {
+  animation: hpShake 0.34s ease-in-out;
+}
+
+@keyframes floatPopupUp {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 10px) scale(0.86);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, -6px) scale(1.08);
+  }
+  75% {
+    opacity: 1;
+    transform: translate(-50%, -32px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -52px) scale(0.95);
+  }
+}
+
+.float-popup-anim {
+  animation: floatPopupUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes rainDropSlide {
+  0% {
+    transform: translateY(-10vh);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.72;
+  }
+  85% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translateY(108vh);
+    opacity: 0;
+  }
+}
+
+.rain-glass-drop {
+  animation: rainDropSlide 2.6s linear infinite;
+}
+
+@keyframes confettiFall {
+  0% {
+    transform: translateY(-12vh) rotate(0deg);
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(108vh) rotate(680deg);
+    opacity: 0.25;
+  }
+}
+
+.victory-confetti {
+  animation: confettiFall linear infinite;
+}
+
+/* Text outline pour haute lisibilité en course */
+.race-text-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 4px rgba(2, 6, 23, 0.9);
+  text-shadow: 0 6px 24px rgba(0, 0, 0, 0.72);
+}
+
+.nameplate-text-shadow {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+}
+
+/* Marges de sécurité (encoche iPhone / barre de gestes Android & tablette) */
+.safe-hud-pad {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+  padding-right: max(0.65rem, env(safe-area-inset-right));
+  padding-bottom: max(0.65rem, env(safe-area-inset-bottom));
+  padding-left: max(0.65rem, env(safe-area-inset-left));
+}
+
+.touch-control-surface {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.touch-pad-btn {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: transform 90ms ease-out, filter 90ms ease-out, background-color 120ms ease-out;
+}
+
+.touch-pad-btn:active,
+.touch-pad-btn[data-pressed="true"] {
+  transform: scale(0.92);
+  filter: brightness(1.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .countdown-slam,
+  .countdown-go,
+  .countdown-ring,
+  .alert-missile-anim,
+  .wiper-arm,
+  .wiper-arm-delayed,
+  .fx-speed-lines,
+  .hp-critical-pulse,
+  .hp-hit-shake,
+  .float-popup-anim,
+  .rain-glass-drop,
+  .victory-confetti,
+  .drift-ready-glow,
+  .slot-pickup-pop {
+    animation: none;
+  }
+  .touch-pad-btn:active,
+  .touch-pad-btn[data-pressed="true"] {
+    transform: none;
+  }
+}
