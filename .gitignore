@@ -3,6 +3,7 @@ build/
 dist/
 dev-dist/
 .aistudio/
+public/assets/aistudio/
 coverage/
 .DS_Store
 *.log
